@@ -1,0 +1,2291 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 9
+/Kids [ 4 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 27 0 R 30 0 R 33 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F1-1 8 0 R
+/F2 9 0 R
+/F2-0 10 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3740
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+Q
+q
+1 0 0 1 62.69291 732.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 19 Tf 24 TL 109.8489 0 Td (CSA02 \226 C PROGRAMMING) Tj T* -109.8489 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 696.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 19 Tf 24 TL 133.5894 0 Td (ASSIGNMENT 2 \226 CO2) Tj T* -133.5894 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 668.8661 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL 79.66338 0 Td (Expression Analysis, Decision Engineering and Iterative Control) Tj T* -79.66338 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 650.8661 cm
+Q
+q
+1 0 0 1 62.69291 562.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 88 481.8898 -18 re f*
+1 1 1 rg
+n 0 70 481.8898 -17.5 re f*
+.945098 .960784 .976471 rg
+n 0 52.5 481.8898 -17.5 re f*
+1 1 1 rg
+n 0 35 481.8898 -17.5 re f*
+.945098 .960784 .976471 rg
+n 0 17.5 481.8898 -17.5 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Programme) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 74.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (B.E. / B.Tech) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 56.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (Course Code) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 56.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (CSA02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 39 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (Course Name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 39 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (C Programming) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (Student Name / Register Number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 21.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (GitHub Repository Link) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F1 7.8 Tf 9.5 TL (________________________________) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 88 m 481.8898 88 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 88 l S
+n 481.8898 0 m 481.8898 88 l S
+n 0 70 m 481.8898 70 l S
+n 0 52.5 m 481.8898 52.5 l S
+n 0 35 m 481.8898 35 l S
+n 0 17.5 m 481.8898 17.5 l S
+n 164.4094 0 m 164.4094 88 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 556.8661 cm
+Q
+q
+1 0 0 1 62.69291 511.8661 cm
+q
+BT 1 0 0 1 0 29.8 Tm 13 TL /F2 9.2 Tf 0 0 0 rg (Note:) Tj /F1 9.2 Tf ( This answer document follows the five tasks and evidence requirements in the supplied assignment sheet.) Tj T* (Replace the blank student details and run the programs with your compiler before submission. Record your own) Tj T* (observed outputs and timings.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+210 427 330 18 re
+f*
+n
+210 409 330 18 re
+f*
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 214 433 Tm
+(Keerthi\056P  \174  Register Number\072 1921260078) Tj
+T*
+ET
+BT
+1 0 0 1 214 415 Tm
+(To be added after creating the repository) Tj
+T*
+ET
+Q
+
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+170 696 260 30 re
+f*
+0.090196 0.211765 0.364706 rg
+BT
+/F2-0 19 Tf
+22.8 TL
+ET
+BT
+1 0 0 1 196.2823 709 Tm
+(ASSIGNMENT 1 \226 CO1) Tj
+T*
+ET
+1 1 1 rg
+n
+205 405 340 42 re
+f*
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 8218
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 765.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK 1 \226 Diagnose Expressions and Operator Behaviour) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 742.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.1 Intended fare calculation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 723.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F1 9.2 Tf 13 TL -0.033567 Tw (A clear calculation should be performed in named stages so that each business rule can be checked independently:) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 62.69291 560.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 158 481.8898 -18 re f*
+1 1 1 rg
+n 0 140 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 120 481.8898 -20 re f*
+1 1 1 rg
+n 0 100 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 80 481.8898 -20 re f*
+1 1 1 rg
+n 0 60 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 40 481.8898 -20 re f*
+1 1 1 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 144 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 144 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Operation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 228.937 144 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Example expression) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 126 Tm (1) Tj T* ET
+BT 1 0 0 1 44.68504 126 Tm (Validate input distance and vehicle category) Tj T* ET
+BT 1 0 0 1 228.937 126 Tm (distance &gt; 0; category is a supported value) Tj T* ET
+BT 1 0 0 1 5 106 Tm (2) Tj T* ET
+BT 1 0 0 1 44.68504 106 Tm (Calculate base fare) Tj T* ET
+BT 1 0 0 1 228.937 106 Tm (baseFare = distance * ratePerKm) Tj T* ET
+BT 1 0 0 1 5 86 Tm (3) Tj T* ET
+BT 1 0 0 1 44.68504 86 Tm (Apply vehicle-category multiplier) Tj T* ET
+BT 1 0 0 1 228.937 86 Tm (categoryFare = baseFare * categoryFactor) Tj T* ET
+BT 1 0 0 1 5 66 Tm (4) Tj T* ET
+BT 1 0 0 1 44.68504 66 Tm (Add peak-hour surcharge when applicable) Tj T* ET
+BT 1 0 0 1 228.937 66 Tm (peakFare = isPeak ? categoryFare * 0.20 : 0) Tj T* ET
+BT 1 0 0 1 5 46 Tm (5) Tj T* ET
+BT 1 0 0 1 44.68504 46 Tm (Calculate subtotal) Tj T* ET
+BT 1 0 0 1 228.937 46 Tm (subtotal = categoryFare + peakFare) Tj T* ET
+BT 1 0 0 1 5 26 Tm (6) Tj T* ET
+BT 1 0 0 1 44.68504 26 Tm (Apply eligible student concession) Tj T* ET
+BT 1 0 0 1 228.937 26 Tm (finalFare = eligible ? subtotal * 0.90 : subtotal) Tj T* ET
+BT 1 0 0 1 5 6 Tm (7) Tj T* ET
+BT 1 0 0 1 44.68504 6 Tm (Store and display the result) Tj T* ET
+BT 1 0 0 1 228.937 6 Tm (finalFare assigned to a double variable) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 158 m 481.8898 158 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 158 l S
+n 481.8898 0 m 481.8898 158 l S
+n 0 140 m 481.8898 140 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 39.68504 0 m 39.68504 158 l S
+n 223.937 0 m 223.937 158 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 554.8661 cm
+Q
+q
+1 0 0 1 62.69291 522.8661 cm
+q
+BT 1 0 0 1 0 16.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (Operators used: arithmetic \(+, -, *, /, %\), relational \() Tj (<) Tj (, >) Tj (, ==, !=, <) Tj (=, >) Tj (=\), logical \() Tj (&) Tj (&) Tj (, ||, !\), conditional \(?:\), and) Tj T* (assignment \(=, +=\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 499.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.2 Precedence and associativity examples) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 376.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 118 481.8898 -18 re f*
+1 1 1 rg
+n 0 100 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 80 481.8898 -20 re f*
+1 1 1 rg
+n 0 60 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 40 481.8898 -20 re f*
+1 1 1 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 104 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Expression) Tj T* ET
+Q
+Q
+q
+1 0 0 1 183.5827 104 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Predicted result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 104 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Reason) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 86 Tm (2 + 3 * 4) Tj T* ET
+BT 1 0 0 1 183.5827 86 Tm (14) Tj T* ET
+BT 1 0 0 1 274.2913 86 Tm (Multiplication has higher precedence than addition.) Tj T* ET
+BT 1 0 0 1 5 66 Tm (\(20 - 5\) / 3) Tj T* ET
+BT 1 0 0 1 183.5827 66 Tm (5) Tj T* ET
+BT 1 0 0 1 274.2913 66 Tm (Parentheses are evaluated first; integer division truncates.) Tj T* ET
+BT 1 0 0 1 5 46 Tm (10 - 4 - 2) Tj T* ET
+BT 1 0 0 1 183.5827 46 Tm (4) Tj T* ET
+BT 1 0 0 1 274.2913 46 Tm (Subtraction is left-associative: \(10 - 4\) - 2.) Tj T* ET
+BT 1 0 0 1 5 26 Tm (2 + 6 / 4.0) Tj T* ET
+BT 1 0 0 1 183.5827 26 Tm (3.5) Tj T* ET
+BT 1 0 0 1 274.2913 26 Tm (4.0 makes the division floating-point.) Tj T* ET
+BT 1 0 0 1 5 6 Tm (5 > 3 && 8 < 10) Tj T* ET
+BT 1 0 0 1 183.5827 6 Tm (1 \(true\)) Tj T* ET
+BT 1 0 0 1 274.2913 6 Tm (Relational operators are evaluated before logical AND.) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 118 m 481.8898 118 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 118 l S
+n 481.8898 0 m 481.8898 118 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 178.5827 0 m 178.5827 118 l S
+n 269.2913 0 m 269.2913 118 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 370.8661 cm
+Q
+q
+1 0 0 1 62.69291 347.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.3 Integer division and type conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 302.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (If distance is stored as an integer, the expression distance / 2 performs integer division. For example, 5 / 2 gives 2,) Tj T* (not 2.5. Use a floating-point operand or cast to preserve the fraction: \(double\)distance / 2.0. In a fare calculation,) Tj T* (store monetary intermediate values in double and avoid accidental integer division.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 263.4661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 27.3 Tm /F3 7.1 Tf 8.6 TL (int distance = 5;) Tj T* (double rate = 2.50;) Tj T* (double wrongFare = \(distance / 2\) * rate;       /* 2 * 2.50 = 5.00 */) Tj T* (double correctFare = \(\(double\)distance / 2.0\) * rate; /* 2.5 * 2.50 = 6.25 */) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 240.4661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.4 Undefined or unsequenced behaviour) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 195.4661 cm
+q
+BT 1 0 0 1 0 29.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (An expression such as ) Tj /F2 9.2 Tf (i = i++ + 1;) Tj /F1 9.2 Tf ( modifies i more than once without a valid sequencing relationship in the) Tj T* (expression. Its behaviour is undefined in C. Do not depend on a compiler-specific result. Rewrite it as separate) Tj T* (statements:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 173.2661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 10.1 Tm /F3 7.1 Tf 8.6 TL (i++;) Tj T* (i = i + 1;) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 150.2661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.5 Compact expression versus intermediate variables) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 92.26614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (A compact expression may use fewer source lines, but it is harder to inspect and debug. Named intermediate) Tj T* (variables use a small amount of extra storage and assignments, while making each fare rule visible. Both) Tj T* (approaches have constant-time arithmetic complexity, O\(1\), for one trip. Intermediate variables are recommended) Tj T* (because maintainability and correctness are more important than saving a few temporary variables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 69.26614 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1.6 Sample C program) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 17 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 2672
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 363.4661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 414.3 Tm /F3 7.1 Tf 8.6 TL (#include <stdio.h>) Tj T*  T* (int main\(void\) {) Tj T* (    double distance, rate, factor, baseFare, peakFare = 0.0;) Tj T* (    double subtotal, finalFare;) Tj T* (    int peak, student;) Tj T*  T* (    printf\("Enter distance in km: "\);) Tj T* (    if \(scanf\("%lf", &distance\) != 1 || distance <= 0\) {) Tj T* (        printf\("Invalid distance.\\n"\);) Tj T* (        return 1;) Tj T* (    }) Tj T*  T* (    printf\("Enter rate per km: "\);) Tj T* (    if \(scanf\("%lf", &rate\) != 1 || rate < 0\) {) Tj T* (        printf\("Invalid rate.\\n"\);) Tj T* (        return 1;) Tj T* (    }) Tj T*  T* (    printf\("Enter category factor \(1.0, 1.5 or 2.0\): "\);) Tj T* (    if \(scanf\("%lf", &factor\) != 1 ||) Tj T* (        !\(factor == 1.0 || factor == 1.5 || factor == 2.0\)\) {) Tj T* (        printf\("Invalid category factor.\\n"\);) Tj T* (        return 1;) Tj T* (    }) Tj T*  T* (    printf\("Peak hour? \(1=yes, 0=no\): "\);) Tj T* (    if \(scanf\("%d", &peak\) != 1 || \(peak != 0 && peak != 1\)\) {) Tj T* (        printf\("Invalid peak-hour value.\\n"\);) Tj T* (        return 1;) Tj T* (    }) Tj T*  T* (    printf\("Eligible student? \(1=yes, 0=no\): "\);) Tj T* (    if \(scanf\("%d", &student\) != 1 || \(student != 0 && student != 1\)\) {) Tj T* (        printf\("Invalid student value.\\n"\);) Tj T* (        return 1;) Tj T* (    }) Tj T*  T* (    baseFare = distance * rate;) Tj T* (    subtotal = baseFare * factor;) Tj T* (    if \(peak\) {) Tj T* (        peakFare = subtotal * 0.20;) Tj T* (    }) Tj T* (    subtotal += peakFare;) Tj T* (    finalFare = student ? subtotal * 0.90 : subtotal;) Tj T*  T* (    printf\("Final fare = %.2f\\n", finalFare\);) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 330.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL -0.03681 Tw (Sample check: distance = 5, rate = 10, factor = 1.0, peak = 1, student = 1. Base = 50; peak surcharge = 10; subtotal) Tj T* 0 Tw (= 60; final fare = 54.00.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 20 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 5833
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 765.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK 2 \226 Design Robust Decision Logic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 742.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.1 Example fare-band rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 697.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (For demonstration, define three distance bands: short \(0\2265 km\), medium \(more than 5 and up to 15 km\), and long) Tj T* (\(more than 15 km\). Reject zero, negative and unsupported distances. These are illustrative thresholds; replace) Tj T* (them if the faculty provides official tariff limits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 674.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.2 Else-if implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 592.4661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 70.3 Tm /F3 7.1 Tf 8.6 TL (if \(distance <= 0\) {) Tj T* (    printf\("Invalid distance"\);) Tj T* (} else if \(distance <= 5\) {) Tj T* (    printf\("SHORT"\);) Tj T* (} else if \(distance <= 15\) {) Tj T* (    printf\("MEDIUM"\);) Tj T* (} else {) Tj T* (    printf\("LONG"\);) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 569.4661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.3 Switch-based implementation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 537.4661 cm
+q
+BT 1 0 0 1 0 16.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (A switch cannot directly test arbitrary relational ranges such as distance <) Tj (= 5. It can be used after converting the) Tj T* (distance to a discrete band code:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 420.6661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 104.7 Tm /F3 7.1 Tf 8.6 TL (int band;) Tj T* (if \(distance <= 0\) band = 0;) Tj T* (else if \(distance <= 5\) band = 1;) Tj T* (else if \(distance <= 15\) band = 2;) Tj T* (else band = 3;) Tj T*  T* (switch \(band\) {) Tj T* (    case 0: printf\("Invalid distance"\); break;) Tj T* (    case 1: printf\("SHORT"\); break;) Tj T* (    case 2: printf\("MEDIUM"\); break;) Tj T* (    case 3: printf\("LONG"\); break;) Tj T* (    default: printf\("Unknown band"\); break;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 387.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (Every case ends with break to prevent fall-through. If break is omitted, execution continues into the following case) Tj T* (statements until a break or the end of the switch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 364.6661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.4 Boundary test table) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 161.6661 cm
+q
+.090196 .211765 .364706 rg
+n 0 198 481.8898 -18 re f*
+1 1 1 rg
+n 0 180 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 160 481.8898 -20 re f*
+1 1 1 rg
+n 0 140 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 120 481.8898 -20 re f*
+1 1 1 rg
+n 0 100 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 80 481.8898 -20 re f*
+1 1 1 rg
+n 0 60 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 40 481.8898 -20 re f*
+1 1 1 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 184 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Input distance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 184 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Expected result) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 166 Tm (-1 km) Tj T* ET
+BT 1 0 0 1 160.9055 166 Tm (Reject \226 negative) Tj T* ET
+BT 1 0 0 1 5 146 Tm (0 km) Tj T* ET
+BT 1 0 0 1 160.9055 146 Tm (Reject \226 zero is not a valid trip) Tj T* ET
+BT 1 0 0 1 5 126 Tm (0.01 km) Tj T* ET
+BT 1 0 0 1 160.9055 126 Tm (SHORT) Tj T* ET
+BT 1 0 0 1 5 106 Tm (5 km) Tj T* ET
+BT 1 0 0 1 160.9055 106 Tm (SHORT) Tj T* ET
+BT 1 0 0 1 5 86 Tm (5.01 km) Tj T* ET
+BT 1 0 0 1 160.9055 86 Tm (MEDIUM) Tj T* ET
+BT 1 0 0 1 5 66 Tm (15 km) Tj T* ET
+BT 1 0 0 1 160.9055 66 Tm (MEDIUM) Tj T* ET
+BT 1 0 0 1 5 46 Tm (15.01 km) Tj T* ET
+BT 1 0 0 1 160.9055 46 Tm (LONG) Tj T* ET
+BT 1 0 0 1 5 26 Tm (Very large value) Tj T* ET
+BT 1 0 0 1 160.9055 26 Tm (LONG, if within accepted input limits) Tj T* ET
+BT 1 0 0 1 5 6 Tm (Non-numeric input) Tj T* ET
+BT 1 0 0 1 160.9055 6 Tm (Reject \226 input conversion fails) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 198 m 481.8898 198 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 198 l S
+n 481.8898 0 m 481.8898 198 l S
+n 0 180 m 481.8898 180 l S
+n 0 160 m 481.8898 160 l S
+n 0 140 m 481.8898 140 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 155.9055 0 m 155.9055 198 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 155.6661 cm
+Q
+q
+1 0 0 1 62.69291 132.6661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.5 Recommended decision design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.66614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL -0.063332 Tw (Use an else-if ladder for distance ranges because the conditions are relational and ordered. Validate input first, then) Tj T* 0 Tw (classify the distance, then apply passenger and concession rules in separate, clearly named steps. This avoids) Tj T* (overlapping conditions and makes the business rules easier to audit. Use switch only for discrete values such as) Tj T* (passenger type or a previously calculated band code.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 5358
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 769.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2.6 Nested if versus lookup table) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 724.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Nested if statements are simple for a small number of fare bands. A lookup table becomes easier to update when) Tj T* (many routes or tariff categories exist. A linear table search takes O\(n\) time and O\(n\) storage; a sorted table with) Tj T* (binary search takes O\(log n\) time. For three fixed bands, an else-if ladder is the clearest choice.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 695.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK 3 \226 Use Short-Circuit and Bitwise Operations Correctly) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 672.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3.1 Short-circuit demonstration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 640.8661 cm
+q
+BT 1 0 0 1 0 16.8 Tm -0.10372 Tw 13 TL /F1 9.2 Tf 0 0 0 rg (In C, &) Tj (& stops when its left operand is false, and || stops when its left operand is true. The following counter function) Tj T* 0 Tw (demonstrates whether the second operand is evaluated:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 438.0661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 190.7 Tm /F3 7.1 Tf 8.6 TL (#include <stdio.h>) Tj T*  T* (int calls = 0;) Tj T*  T* (int checkStatus\(void\) {) Tj T* (    calls++;) Tj T* (    return 1;) Tj T* (}) Tj T*  T* (int main\(void\) {) Tj T* (    int result;) Tj T*  T* (    result = 0 && checkStatus\(\);) Tj T* (    printf\("0 && checkStatus\(\): result=%d, calls=%d\\n", result, calls\);) Tj T*  T* (    result = 1 || checkStatus\(\);) Tj T* (    printf\("1 || checkStatus\(\): result=%d, calls=%d\\n", result, calls\);) Tj T*  T* (    result = 1 && checkStatus\(\);) Tj T* (    printf\("1 && checkStatus\(\): result=%d, calls=%d\\n", result, calls\);) Tj T*  T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 405.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (Expected call counts after each expression: 0, 0, and 1. The first two expressions skip the function call. The third) Tj T* (evaluates it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 382.0661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3.2 Logical versus bitwise operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 319.0661 cm
+q
+.090196 .211765 .364706 rg
+n 0 58 481.8898 -18 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 44 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 44 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 288.4646 44 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Function-call effect) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 26 Tm (&& and ||) Tj T* ET
+BT 1 0 0 1 104.2126 26 Tm (Logical AND / OR; result is 0 or 1) Tj T* ET
+BT 1 0 0 1 288.4646 26 Tm (May skip the right operand due to short-circuiting) Tj T* ET
+BT 1 0 0 1 5 6 Tm (& and |) Tj T* ET
+BT 1 0 0 1 104.2126 6 Tm (Bitwise AND / OR on integer bits) Tj T* ET
+BT 1 0 0 1 288.4646 6 Tm (Both operands are evaluated) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 58 m 481.8898 58 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 58 l S
+n 481.8898 0 m 481.8898 58 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 99.2126 0 m 99.2126 58 l S
+n 283.4646 0 m 283.4646 58 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 313.0661 cm
+Q
+q
+1 0 0 1 62.69291 281.0661 cm
+q
+BT 1 0 0 1 0 16.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (Use logical operators for conditions. Bitwise operators are for manipulating bit patterns. Replacing &) Tj (& with & can) Tj T* (cause an unnecessary function call or an unsafe evaluation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 258.0661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3.3 Five warning flags) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 226.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (Use an unsigned integer so bit operations are performed on an unsigned bit pattern. Define five flags as powers of) Tj T* (two:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.86614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 139.1 Tm /F3 7.1 Tf 8.6 TL (#include <stdio.h>) Tj T*  T* (#define LOW_FUEL       \(1u << 0\)) Tj T* (#define ENGINE_TEMP    \(1u << 1\)) Tj T* (#define DOOR_OPEN      \(1u << 2\)) Tj T* (#define BRAKE_WARNING  \(1u << 3\)) Tj T* (#define SERVICE_DUE    \(1u << 4\)) Tj T*  T* (unsigned int setFlag\(unsigned int r, unsigned int f\) {) Tj T* (    return r | f;) Tj T* (}) Tj T* (unsigned int clearFlag\(unsigned int r, unsigned int f\) {) Tj T* (    return r & ~f;) Tj T* (}) Tj T* (unsigned int toggleFlag\(unsigned int r, unsigned int f\) {) Tj T* (    return r ^ f;) Tj T* (}) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 26 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 4414
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 595.6661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 182.1 Tm /F3 7.1 Tf 8.6 TL (int testFlag\(unsigned int r, unsigned int f\) {) Tj T* (    return \(r & f\) != 0u;) Tj T* (}) Tj T*  T* (int main\(void\) {) Tj T* (    unsigned int reg = 0u;) Tj T*  T* (    reg = setFlag\(reg, LOW_FUEL\);) Tj T* (    reg = setFlag\(reg, DOOR_OPEN\);) Tj T* (    reg = setFlag\(reg, SERVICE_DUE\);) Tj T* (    printf\("After set: %u\\n", reg\);) Tj T*  T* (    reg = clearFlag\(reg, DOOR_OPEN\);) Tj T* (    printf\("After clear DOOR_OPEN: %u\\n", reg\);) Tj T*  T* (    reg = toggleFlag\(reg, ENGINE_TEMP\);) Tj T* (    printf\("After toggle ENGINE_TEMP: %u\\n", reg\);) Tj T*  T* (    printf\("LOW_FUEL active? %s\\n",) Tj T* (           testFlag\(reg, LOW_FUEL\) ? "Yes" : "No"\);) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 572.6661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3.4 Predicted register trace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 429.6661 cm
+q
+.090196 .211765 .364706 rg
+n 0 138 481.8898 -18 re f*
+1 1 1 rg
+n 0 120 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 100 481.8898 -20 re f*
+1 1 1 rg
+n 0 80 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 60 481.8898 -20 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Operation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Binary \(five low bits\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Decimal) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 106 Tm (Initial) Tj T* ET
+BT 1 0 0 1 169.4094 106 Tm (00000) Tj T* ET
+BT 1 0 0 1 339.4882 106 Tm (0) Tj T* ET
+BT 1 0 0 1 5 86 Tm (Set LOW_FUEL) Tj T* ET
+BT 1 0 0 1 169.4094 86 Tm (00001) Tj T* ET
+BT 1 0 0 1 339.4882 86 Tm (1) Tj T* ET
+BT 1 0 0 1 5 66 Tm (Set DOOR_OPEN) Tj T* ET
+BT 1 0 0 1 169.4094 66 Tm (00101) Tj T* ET
+BT 1 0 0 1 339.4882 66 Tm (5) Tj T* ET
+BT 1 0 0 1 5 46 Tm (Set SERVICE_DUE) Tj T* ET
+BT 1 0 0 1 169.4094 46 Tm (10101) Tj T* ET
+BT 1 0 0 1 339.4882 46 Tm (21) Tj T* ET
+BT 1 0 0 1 5 26 Tm (Clear DOOR_OPEN) Tj T* ET
+BT 1 0 0 1 169.4094 26 Tm (10001) Tj T* ET
+BT 1 0 0 1 339.4882 26 Tm (17) Tj T* ET
+BT 1 0 0 1 5 6 Tm (Toggle ENGINE_TEMP) Tj T* ET
+BT 1 0 0 1 169.4094 6 Tm (10011) Tj T* ET
+BT 1 0 0 1 339.4882 6 Tm (19) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 138 m 481.8898 138 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 138 l S
+n 481.8898 0 m 481.8898 138 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 164.4094 0 m 164.4094 138 l S
+n 334.4882 0 m 334.4882 138 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 423.6661 cm
+Q
+q
+1 0 0 1 62.69291 378.6661 cm
+q
+BT 1 0 0 1 0 29.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (The bitwise precedence rules should be made explicit with parentheses, for example \(reg & flag\) != 0u. Use) Tj T* (unsigned constants such as 1u when shifting, and ensure the shift count is smaller than the width of the unsigned) Tj T* (type.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 355.6661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3.5 Bit flags versus Boolean array) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 297.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (Five bit flags can be stored in one unsigned integer, requiring only a small fixed amount of memory and) Tj T* (constant-time set, clear, toggle and test operations. A Boolean array is often easier for beginners to read and can) Tj T* (represent more flags without bit masks, but it generally uses more storage. Bit flags are suitable when compact) Tj T* (representation matters; arrays are suitable when clarity and flexible indexing matter.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 29 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 5957
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 765.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK 4 \226 Engineer Loops and Control Flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 742.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4.1 Choosing loop structures) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 659.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 78 481.8898 -18 re f*
+1 1 1 rg
+n 0 60 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 40 481.8898 -20 re f*
+1 1 1 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 64 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Loop) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 64 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Suitable stage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 64 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Reason) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 46 Tm (for) Tj T* ET
+BT 1 0 0 1 90.03937 46 Tm (Process a known number of records) Tj T* ET
+BT 1 0 0 1 274.2913 46 Tm (Initialization, condition and update are together.) Tj T* ET
+BT 1 0 0 1 5 26 Tm (while) Tj T* ET
+BT 1 0 0 1 90.03937 26 Tm (Read records until a sentinel is entered) Tj T* ET
+BT 1 0 0 1 274.2913 26 Tm (The number of records is not known in advance.) Tj T* ET
+BT 1 0 0 1 5 6 Tm (do-while) Tj T* ET
+BT 1 0 0 1 90.03937 6 Tm (Display a menu at least once) Tj T* ET
+BT 1 0 0 1 274.2913 6 Tm (The body must execute before the condition is checked.) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 78 m 481.8898 78 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 78 l S
+n 481.8898 0 m 481.8898 78 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 85.03937 0 m 85.03937 78 l S
+n 269.2913 0 m 269.2913 78 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 653.8661 cm
+Q
+q
+1 0 0 1 62.69291 630.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4.2 Working C implementation: sentinel processing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 230.2661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 388.5 Tm /F3 7.1 Tf 8.6 TL (#include <stdio.h>) Tj T*  T* (int main\(void\) {) Tj T* (    int count = 0;) Tj T* (    double distance, totalDistance = 0.0;) Tj T* (    double rate, totalFare = 0.0;) Tj T*  T* (    printf\("Enter trip distance \(-1 to finish\):\\n"\);) Tj T*  T* (    while \(1\) {) Tj T* (        printf\("Distance: "\);) Tj T* (        if \(scanf\("%lf", &distance\) != 1\) {) Tj T* (            printf\("Malformed input. Stopping safely.\\n"\);) Tj T* (            break;) Tj T* (        }) Tj T*  T* (        if \(distance == -1.0\) {) Tj T* (            break;                 /* sentinel */) Tj T* (        }) Tj T*  T* (        if \(distance <= 0.0\) {) Tj T* (            printf\("Invalid distance; record skipped.\\n"\);) Tj T* (            continue;              /* skip this record */) Tj T* (        }) Tj T*  T* (        printf\("Rate per km: "\);) Tj T* (        if \(scanf\("%lf", &rate\) != 1\) {) Tj T* (            printf\("Malformed rate. Stopping safely.\\n"\);) Tj T* (            break;) Tj T* (        }) Tj T*  T* (        if \(rate < 0.0\) {) Tj T* (            printf\("Invalid rate; record skipped.\\n"\);) Tj T* (            continue;) Tj T* (        }) Tj T*  T* (        totalDistance += distance;) Tj T* (        totalFare += distance * rate;) Tj T* (        count++;) Tj T* (    }) Tj T*  T* (    printf\("Valid records: %d\\n", count\);) Tj T* (    printf\("Total distance: %.2f km\\n", totalDistance\);) Tj T* (    printf\("Total fare: %.2f\\n", totalFare\);) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 197.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (The while loop is appropriate because the total number of trip records is unknown. break exits when the sentinel or) Tj T* (malformed input is found. continue skips an invalid record and returns to the next iteration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 174.2661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4.3 Representative loop trace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 71.26614 cm
+q
+.090196 .211765 .364706 rg
+n 0 98 481.8898 -18 re f*
+1 1 1 rg
+n 0 80 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 60 481.8898 -20 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 84 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Input distance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 132.5591 84 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 373.5039 84 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Valid count after action) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 66 Tm (3) Tj T* ET
+BT 1 0 0 1 132.5591 66 Tm (Accept; read rate and add fare) Tj T* ET
+BT 1 0 0 1 373.5039 66 Tm (1) Tj T* ET
+BT 1 0 0 1 5 46 Tm (0) Tj T* ET
+BT 1 0 0 1 132.5591 46 Tm (Reject and continue) Tj T* ET
+BT 1 0 0 1 373.5039 46 Tm (1) Tj T* ET
+BT 1 0 0 1 5 26 Tm (7) Tj T* ET
+BT 1 0 0 1 132.5591 26 Tm (Accept; read rate and add fare) Tj T* ET
+BT 1 0 0 1 373.5039 26 Tm (2) Tj T* ET
+BT 1 0 0 1 5 6 Tm (-1) Tj T* ET
+BT 1 0 0 1 132.5591 6 Tm (Sentinel; break) Tj T* ET
+BT 1 0 0 1 373.5039 6 Tm (2) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 98 m 481.8898 98 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 98 l S
+n 481.8898 0 m 481.8898 98 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 127.5591 0 m 127.5591 98 l S
+n 368.5039 0 m 368.5039 98 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+29 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 32 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+31 0 obj
+<<
+/Length 6909
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 778.8661 cm
+Q
+q
+1 0 0 1 62.69291 746.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (The loop body is entered four times in this trace. Two records are accepted, one invalid record is skipped, and the) Tj T* (final sentinel terminates processing. The exact number of condition checks is workload-dependent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 723.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4.4 Sentinel versus known record count) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 665.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (A sentinel-controlled loop is useful when the number of records is unknown, but the sentinel value must not be a) Tj T* (valid record. If the first input is the sentinel, the loop processes zero records. A known-count loop is appropriate) Tj T* (when the number of records is supplied in advance; a for loop makes the iteration count explicit. Both designs must) Tj T* (check scanf return values to detect malformed input.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 642.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4.5 Loop versus goto) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 584.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (A goto-based version can jump to a label for repeated processing, but jumps may make control flow difficult to) Tj T* (follow and verify. Structured loops express repetition directly, make loop conditions visible and reduce accidental) Tj T* (jumps into unrelated code. Therefore, while/for/do-while should be preferred for normal iteration. goto may be) Tj T* (appropriate for limited cleanup patterns in C, but not as a replacement for ordinary loops.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 555.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK 5 \226 Measure, Test and Recommend the Control Strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 532.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5.1 Branch-oriented test matrix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 289.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 238 481.8898 -18 re f*
+1 1 1 rg
+n 0 220 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 200 481.8898 -20 re f*
+1 1 1 rg
+n 0 180 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 160 481.8898 -20 re f*
+1 1 1 rg
+n 0 140 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 120 481.8898 -20 re f*
+1 1 1 rg
+n 0 100 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 80 481.8898 -20 re f*
+1 1 1 rg
+n 0 60 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 40 481.8898 -20 re f*
+1 1 1 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 224 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.02362 224 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Input / situation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260.1181 224 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Expected branch or exit) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 206 Tm (T1) Tj T* ET
+BT 1 0 0 1 56.02362 206 Tm (Valid short distance) Tj T* ET
+BT 1 0 0 1 260.1181 206 Tm (Short-distance branch) Tj T* ET
+BT 1 0 0 1 5 186 Tm (T2) Tj T* ET
+BT 1 0 0 1 56.02362 186 Tm (Distance exactly 5 km) Tj T* ET
+BT 1 0 0 1 260.1181 186 Tm (Upper boundary of short band) Tj T* ET
+BT 1 0 0 1 5 166 Tm (T3) Tj T* ET
+BT 1 0 0 1 56.02362 166 Tm (Distance just above 5 km) Tj T* ET
+BT 1 0 0 1 260.1181 166 Tm (Medium-distance branch) Tj T* ET
+BT 1 0 0 1 5 146 Tm (T4) Tj T* ET
+BT 1 0 0 1 56.02362 146 Tm (Distance exactly 15 km) Tj T* ET
+BT 1 0 0 1 260.1181 146 Tm (Upper boundary of medium band) Tj T* ET
+BT 1 0 0 1 5 126 Tm (T5) Tj T* ET
+BT 1 0 0 1 56.02362 126 Tm (Distance above 15 km) Tj T* ET
+BT 1 0 0 1 260.1181 126 Tm (Long-distance branch) Tj T* ET
+BT 1 0 0 1 5 106 Tm (T6) Tj T* ET
+BT 1 0 0 1 56.02362 106 Tm (Negative or zero distance) Tj T* ET
+BT 1 0 0 1 260.1181 106 Tm (Validation rejection) Tj T* ET
+BT 1 0 0 1 5 86 Tm (T7) Tj T* ET
+BT 1 0 0 1 56.02362 86 Tm (Peak=1 and student=1) Tj T* ET
+BT 1 0 0 1 260.1181 86 Tm (Peak and concession branches) Tj T* ET
+BT 1 0 0 1 5 66 Tm (T8) Tj T* ET
+BT 1 0 0 1 56.02362 66 Tm (Peak=0 and student=0) Tj T* ET
+BT 1 0 0 1 260.1181 66 Tm (No-surcharge / no-concession branches) Tj T* ET
+BT 1 0 0 1 5 46 Tm (T9) Tj T* ET
+BT 1 0 0 1 56.02362 46 Tm (Sentinel as first record) Tj T* ET
+BT 1 0 0 1 260.1181 46 Tm (Zero-record loop exit) Tj T* ET
+BT 1 0 0 1 5 26 Tm (T10) Tj T* ET
+BT 1 0 0 1 56.02362 26 Tm (Malformed input) Tj T* ET
+BT 1 0 0 1 260.1181 26 Tm (Input-error exit) Tj T* ET
+BT 1 0 0 1 5 6 Tm (T11) Tj T* ET
+BT 1 0 0 1 56.02362 6 Tm (Invalid record between valid records) Tj T* ET
+BT 1 0 0 1 260.1181 6 Tm (continue path) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 238 m 481.8898 238 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 238 l S
+n 481.8898 0 m 481.8898 238 l S
+n 0 220 m 481.8898 220 l S
+n 0 200 m 481.8898 200 l S
+n 0 180 m 481.8898 180 l S
+n 0 160 m 481.8898 160 l S
+n 0 140 m 481.8898 140 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 51.02362 0 m 51.02362 238 l S
+n 255.1181 0 m 255.1181 238 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 283.8661 cm
+Q
+q
+1 0 0 1 62.69291 260.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5.2 Instrumentation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 215.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Counters can measure condition evaluations, loop iterations and validation calls. Increment a counter immediately) Tj T* (before each condition or validation function call. Reset counters before each run and use the same input file for) Tj T* (every design.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 99.06614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 104.7 Tm /F3 7.1 Tf 8.6 TL (unsigned long conditionChecks = 0;) Tj T* (unsigned long loopIterations = 0;) Tj T* (unsigned long validationCalls = 0;) Tj T*  T* (int validDistance\(double d\) {) Tj T* (    validationCalls++;) Tj T* (    conditionChecks++;) Tj T* (    return d > 0.0;) Tj T* (}) Tj T*  T* (/* Inside the processing loop: */) Tj T* (loopIterations++;) Tj T* (conditionChecks++;   /* immediately before evaluating a measured condition */) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 76.06614 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5.3 Comparing alternative designs) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+32 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 35 0 R
+/F2 9 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 6479
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+n 56.69291 42.51969 m 538.5827 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (CSA02 \226 C Programming | Assignment 2 \226 CO2) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 9) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 745.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Compare \(A\) an ordered else-if ladder with \(B\) a lookup-table design. Use identical test data, compiler settings and) Tj T* -0.055697 Tw (hardware. The table below is a results template: run both versions and fill in the measured counts and elapsed time.) Tj T* 0 Tw (Do not report invented timings as experimental evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 602.8661 cm
+q
+.090196 .211765 .364706 rg
+n 0 138 481.8898 -18 re f*
+1 1 1 rg
+n 0 120 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 100 481.8898 -20 re f*
+1 1 1 rg
+n 0 80 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 60 481.8898 -20 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.945098 .960784 .976471 rg
+n 0 20 481.8898 -20 re f*
+1 1 1 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Metric) Tj T* ET
+Q
+Q
+q
+1 0 0 1 169.4094 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Design A: else-if) Tj T* ET
+Q
+Q
+q
+1 0 0 1 328.1496 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Design B: lookup table) Tj T* ET
+Q
+Q
+0 0 0 rg
+BT 1 0 0 1 5 106 Tm (Number of records) Tj T* ET
+BT 1 0 0 1 169.4094 106 Tm (________) Tj T* ET
+BT 1 0 0 1 328.1496 106 Tm (________) Tj T* ET
+BT 1 0 0 1 5 86 Tm (Condition evaluations) Tj T* ET
+BT 1 0 0 1 169.4094 86 Tm (________) Tj T* ET
+BT 1 0 0 1 328.1496 86 Tm (________) Tj T* ET
+BT 1 0 0 1 5 66 Tm (Loop iterations) Tj T* ET
+BT 1 0 0 1 169.4094 66 Tm (________) Tj T* ET
+BT 1 0 0 1 328.1496 66 Tm (________) Tj T* ET
+BT 1 0 0 1 5 46 Tm (Validation calls) Tj T* ET
+BT 1 0 0 1 169.4094 46 Tm (________) Tj T* ET
+BT 1 0 0 1 328.1496 46 Tm (________) Tj T* ET
+BT 1 0 0 1 5 26 Tm (Elapsed time \(ms\)) Tj T* ET
+BT 1 0 0 1 169.4094 26 Tm (________) Tj T* ET
+BT 1 0 0 1 328.1496 26 Tm (________) Tj T* ET
+BT 1 0 0 1 5 6 Tm (All test cases passed?) Tj T* ET
+BT 1 0 0 1 169.4094 6 Tm (Yes / No) Tj T* ET
+BT 1 0 0 1 328.1496 6 Tm (Yes / No) Tj T* ET
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 138 m 481.8898 138 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 138 l S
+n 481.8898 0 m 481.8898 138 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 164.4094 0 m 164.4094 138 l S
+n 323.1496 0 m 323.1496 138 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 596.8661 cm
+Q
+q
+1 0 0 1 62.69291 573.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5.4 Recommendation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 489.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 68.8 Tm /F1 9.2 Tf 13 TL (For a small number of fare bands, an ordered else-if ladder is recommended because the ranges are visible,) Tj T* (boundary ordering is easy to review, and there is little setup overhead. For many routes or frequently changing) Tj T* (tariffs, a lookup table may be easier to maintain. The final choice should be supported by the completed branch) Tj T* (matrix and measured counters. If a condition is inexpensive and likely to reject most records, evaluating it early can) Tj T* (reduce average work. However, conditions with side effects such as audit logging should not be reordered casually) Tj T* (because the order and number of evaluations may change.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 466.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5.5 Complexity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 421.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL -0.000449 Tw (For n trip records, a single pass through the records takes O\(n\) time. The loop uses O\(1\) extra space when it stores) Tj T* 0 Tw (only running totals and counters. An else-if classification with a fixed number of bands is O\(1\) per record. A linear) Tj T* (lookup table with k entries is O\(k\) per record; a sorted table with binary search is O\(log k\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 392.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (SUBMISSION AND REFLECTION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 369.8661 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Reflection \(150\226200 words\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 233.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 120.8 Tm /F1 9.2 Tf 13 TL (The most important design decision in this assignment was to separate input validation, fare classification and fare) Tj T* (calculation into clear stages. This made the program easier to understand and reduced the chance of applying a) Tj T* (concession or surcharge to an invalid trip. While testing expressions, I identified that integer division can silently) Tj T* (remove a fractional part and produce an incorrect fare. Using double values and explicit conversion prevents that) Tj T* (problem. Boundary tests also showed why the order of relational conditions matters: a value at a threshold must) Tj T* -0.094179 Tw (belong to exactly one fare band. In the loop task, malformed input and sentinel handling were considered separately) Tj T* 0 Tw (so that invalid records would not be included in the totals. The use of break and continue was limited to clear exit) Tj T* -0.001637 Tw (and skip situations. One limitation is that the sample tariff thresholds and category factors are illustrative and should) Tj T* 0 Tw (be replaced with official transport rules. In a future version, I would store tariff details in a configurable table, add) Tj T* (more automated tests and compare the alternative designs using measured execution time and branch counters.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 188.8661 cm
+q
+BT 1 0 0 1 0 29.8 Tm 13 TL /F2 9.2 Tf 0 0 0 rg (Before submission:) Tj /F1 9.2 Tf ( Compile and execute every program, replace illustrative fare rules if required by your faculty,) Tj T* -0.063332 Tw (attach screenshots or output logs, complete the measurement table with actual results, and add the source files and) Tj T* 0 Tw (README.md to the required GitHub repository.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+1 1 1 rg
+n
+76 22 270 13 re
+f*
+0.392157 0.454902 0.545098 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 56.7 28.5 Tm
+(CSA02 \226 C Programming \174 Assignment 1 \226 CO1) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+35 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 36
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000169 00000 n 
+0000000218 00000 n 
+0000000497 00000 n 
+0000004289 00000 n 
+0000004396 00000 n 
+0000004503 00000 n 
+0000004610 00000 n 
+0000004722 00000 n 
+0000004835 00000 n 
+0000004941 00000 n 
+0000005198 00000 n 
+0000013469 00000 n 
+0000013577 00000 n 
+0000013834 00000 n 
+0000016559 00000 n 
+0000016667 00000 n 
+0000016924 00000 n 
+0000022810 00000 n 
+0000022918 00000 n 
+0000023175 00000 n 
+0000028586 00000 n 
+0000028694 00000 n 
+0000028951 00000 n 
+0000033418 00000 n 
+0000033526 00000 n 
+0000033783 00000 n 
+0000039793 00000 n 
+0000039901 00000 n 
+0000040158 00000 n 
+0000047120 00000 n 
+0000047228 00000 n 
+0000047485 00000 n 
+0000054017 00000 n 
+trailer
+<<
+/Size 36
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+54125
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [37 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 37 0 R] >> >> >>
+endobj
+36 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:0d846ed3-f515-488b-9d29-a36188e389c7   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-30T13:44:31.193256ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estart◊hflength^‘dnamenjumbf manifestcalgfsha256dhashX ﬁhmÒSÈµÌ∞è˚Ê…9§±nòJêHûø¸˝‡èÌ)œcpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:115bd6d5-6449-4a21-871d-ef7ec789d7aatclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:0d846ed3-f515-488b-9d29-a36188e389c7/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX Ö©kÄXKB\ ]+≈yÙûSíÚu9∞JéÇ¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX ñ\éÌ¢”/X≥sÛlVÕÕÑå @Ñ_îßƒM§≥Jﬁhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe   ˘»ı5Î÷„ô@…¥{Î•òG‡We≠∞†™"ß»ü1Ú‘æÉ◊n20261230134449.974403Z0Ä	Ä†Â .Ó†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" µ~czÎÅ…OZìxRÿΩÓ´≥Î^e¶§√q|tê≥eì„0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄAS„¿%ñM¥x©N›çÂ’æ'DBN}Mdå>J:÷∑Z=¡7|V¿®∏˜Ø÷˘DÁj:†VS≤@]L'  £<<®„ãÖ‡T“frT©R˘w5yÓ9ÈœU´◊J–ªÎm≈b2ó—¡Yeb;ø‚!fçG∂ˆ®œ)∏Æ4ª0Ê=$m5bl±'‘Å"@-$K]µosë∑í<áñR9…√6‚Öπ&å≥Å&∞ -ï»˝'…êìﬁ÷>ÒAIJ3 f8öÂ√óøoŒ˘b‰\!¸{≈ıﬂ–ÑËıê ﬂ;ã‚ø˜È ç|zù£®æèDÖ¬ÇuÍÆ∂úÁ>Bµµº[˜Ñ◊–w±-ñUª}ìz—m‰4Aˇ∑ñôÉ(49j¨AÇ
+ §Èï°GY§qƒÆ5? fﬁkœÛ¿†\¨Zr∫¡)›&‰h~˙†£¬Hh^N•ΩÑw%Ìì§kÙøπ¥˘ÚU‹î‘T62‚µˇúúÏ≤–º,´˛∫ßerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261229170806Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261229170806Z†20270105170805Z°"0 0	+020161231170806Z°#0!0	+0^Ec9˝≥U⁄õµd:-Ó'0	*ÜHÜ˜ ÇÅ ®–7âe˘w}ŒkB”∞…F#1ÕªM;+&({ff¢ÑÀIhk}ªÊ’≥—·$”‹≤ SÍCˆ}2ÖM†(íU*î[ØäÖtΩ˘Ë°?`5÷Wãí$P±˜gd0ál∂æ!ùóSÄ O–J…π•hÎ†»ˇ!æ≈T,y‹B©@:Eç≥1Iñﬂ¥…rvm‹Ÿv-o¥ÿ≈>`|äIrπ≥`Ôvl¡™Z≈V√µ8õ†‘öSˆ‹ÖXè≥yd˘¶Ñ¢3PjAùÆ6AÒv™b°†KóSV∫VÀ’√DÓı
+¸V¸◊˙ê*DôE#«µÛ¨¿Ï√3D ó´e·ˇA£∏Û·tºü 	ß{Œ˚\hõOG¶<fÕqÈÓ#ñÅå˜™Í&∏ ÚÉ¿¿Œ©Áh˚ãef%l‚¡æI¶“âá%b™z√ßà6q¨>üKÀO˘Âˆ\jÇWVmå4n⁄Õ7ﬂ¥õ*†Óÿ≠ÙÎ¿ˆv∂π˝:†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY ìû©Ë≤råâÅnónäÔjå„ÎNåB`ß∏ãˆÕÅ¢"kÍ,—·6∞5. ¿øË‘>πrŒ–"d$´S¿	x“ˆhÄˆ’”“÷¯ÓÃø€&∆»ÑñxÉ^áâí  ÔV›P+˘°e*Ö©äQL#â»
+ÒhHKa´#Ø¥å	7U¿ë’Óè‡∫§˜xåñ;ú8ﬁ≤πø£VG¡ÉPNImÀ¢ZFöàÿ˘({¢˚˚ÿﬁ“vÈíQZw^4î`ç ¢)√"‹ë†ˇæóû¶í∑«N*©'Yè“Gè0€•á%Q[.`N‚6èÆ~$˙ñ˘:4«ƒÙ·9õ∞∂W
+endstream
+endobj
+37 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 36 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000054924 00001 n 
+36 2
+0000055059 00000 n 
+0000079438 00000 n 
+trailer
+<< /Size 38 /Root 3 1 R /Prev 54125 >>
+startxref
+79634
+%%EOF
